@@ -24,6 +24,7 @@
 ### 運用
 
 - [[運用・セキュリティ|Operations-and-Security]]
+- [[AdSense・プライバシー|AdSense-and-Privacy]]
 - [[Webhook設定|GitHub-Webhook-Setup]]
 
 ---

@@ -29,6 +29,7 @@
 ## 運用
 
 - [[運用・インフラ・セキュリティ|Operations-and-Security]]
+- [[Google AdSense・広告表示・プライバシー運用|AdSense-and-Privacy]]
 - [[GitHub Webhook設定|GitHub-Webhook-Setup]]
 
 ## 公開リポジトリの取り扱い
